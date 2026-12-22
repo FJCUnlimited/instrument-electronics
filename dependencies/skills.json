@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "release": "1.0.0",
+  "skills": [
+    {
+      "name": "design-and-review-circuit",
+      "version": "d41e999",
+      "repo": "Keitark/pcba-design-skills",
+      "commit": "d41e9996f052016727403236cf0f7476f8f23a1b",
+      "subdir": ".agents/skills/design-and-review-circuit/",
+      "archive": "review.zip",
+      "url": "https://codeload.github.com/Keitark/pcba-design-skills/zip/d41e9996f052016727403236cf0f7476f8f23a1b",
+      "sha256": "4a8bf3e86633f61acc658492cdac739a07632d34537907e04c09c661d99b7317",
+      "count": 6,
+      "tree_sha256": "2dd9ff715682d547736067bbd6c99ba71df772e16ecbe5065a6e4054ce2bd71a",
+      "required": [
+        "agents/openai.yaml",
+        "assets/circuit-review.md",
+        "references/circuit-audit-checklist.md",
+        "references/evidence-adapters.md"
+      ]
+    },
+    {
+      "name": "embedded-systems",
+      "version": "1.1.0",
+      "repo": "Jeffallan/claude-skills",
+      "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+      "subdir": "plugin/skills/embedded-systems/",
+      "archive": "embedded.zip",
+      "url": "https://codeload.github.com/Jeffallan/claude-skills/zip/2a775921812cc1621a104c29adc2a72d0d243b9d",
+      "sha256": "6771ef6a4bed68f7c6ea03f84b72ef3e7196601819d0736de570711fcc8ec018",
+      "count": 7,
+      "tree_sha256": "d90cc88c9ef5dff68c269bd652370f42321e172a1080cb57bad36d3c8c8b9270",
+      "required": [
+        "references/communication-protocols.md",
+        "references/memory-optimization.md",
+        "references/microcontroller-programming.md",
+        "references/power-optimization.md",
+        "references/rtos-patterns.md"
+      ]
+    },
+    {
+      "name": "lcsc",
+      "version": "6b9767e",
+      "repo": "aklofas/kicad-happy",
+      "commit": "6b9767e19979cdef91631573753b1547efdbeab9",
+      "subdir": "skills/lcsc/",
+      "archive": "lcsc.zip",
+      "url": "https://codeload.github.com/aklofas/kicad-happy/zip/6b9767e19979cdef91631573753b1547efdbeab9",
+      "sha256": "145c80972323d525491e6d189011fc7ca0885f1b6bac01b802a6442a5c44d021",
+      "count": 85,
+      "tree_sha256": "7801001b7b9ce3c31e354f2318924b592f695db4e2814936aa7508faef42622d"
+    },
+    {
+      "name": "easyeda-api",
+      "version": "1.1.102",
+      "repo": "easyeda/easyeda-api-skill",
+      "commit": "0df838b5790890a9f69b3c1480f15d7a2c904b7e",
+      "subdir": "",
+      "archive": "easyeda.zip",
+      "url": "https://codeload.github.com/easyeda/easyeda-api-skill/zip/0df838b5790890a9f69b3c1480f15d7a2c904b7e",
+      "sha256": "d5cca070471c84278bf7b8133e1855ca39e492d9c3506d54c18559c0bcb15aaa",
+      "ws": {
+        "version": "8.21.3",
+        "archive": "ws.tgz",
+        "url": "https://registry.npmjs.org/ws/-/ws-8.21.3.tgz",
+        "sha256": "df3454ef205791ce50b5b9241762dcf9bfe1aa9f7f01d3057229be7dac0c2dc3"
+      },
+      "count": 923,
+      "tree_sha256": "1a8a31a5479e17b86a28b8bfeba158829554b61e7ce22718714604aa2145da9e",
+      "required": [
+        "node_modules/ws/browser.js",
+        "node_modules/ws/index.js",
+        "node_modules/ws/lib/buffer-util.js",
+        "node_modules/ws/lib/constants.js",
+        "node_modules/ws/lib/event-target.js",
+        "node_modules/ws/lib/extension.js",
+        "node_modules/ws/lib/limiter.js",
+        "node_modules/ws/lib/permessage-deflate.js",
+        "node_modules/ws/lib/receiver.js",
+        "node_modules/ws/lib/sender.js",
+        "node_modules/ws/lib/stream.js",
+        "node_modules/ws/lib/subprotocol.js",
+        "node_modules/ws/lib/validation.js",
+        "node_modules/ws/lib/websocket-server.js",
+        "node_modules/ws/lib/websocket.js",
+        "node_modules/ws/package.json",
+        "node_modules/ws/wrapper.mjs",
+        "package-lock.json",
+        "package.json",
+        "scripts/bridge-server.mjs"
+      ]
+    },
+    {
+      "name": "lcsc-agent",
+      "version": "1.1.12",
+      "subdir": "skills/lcsc-agent/",
+      "archive": "lcsc-agent.zip",
+      "url": "https://agent.szlcsc.com/skills/lcsc-agent.zip",
+      "sha256": "baf7ff18ab885b5648789b2fcc730a0e7237d33300f675e682afb8d808de0a96",
+      "count": 11,
+      "tree_sha256": "821de1d8eb7cfad227672cb59ebc70f5d99a87ec171f5993d115f860545450a2",
+      "required": [
+        "_meta.json",
+        "examples.md",
+        "references/appendix.md",
+        "references/call-response-rules.md",
+        "references/fastpath-t1-fallback.md",
+        "references/fastpath-t1.md",
+        "references/install-activation.md",
+        "references/task-cards.md",
+        "references/update-reinstall.md"
+      ]
+    }
+  ]
+}

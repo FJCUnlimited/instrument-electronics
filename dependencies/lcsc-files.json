@@ -1,0 +1,343 @@
+{
+  "upstream": "https://github.com/aklofas/kicad-happy",
+  "commit": "6b9767e19979cdef91631573753b1547efdbeab9",
+  "local_change": "scripts/_core_path.py resolves the upstream sibling libraries inside _vendor/skills for a standalone Codex installation. All other copied files match their upstream Git blob.",
+  "files": {
+    "LICENSE": {
+      "upstream": "LICENSE",
+      "git_blob": "97d226e65276914f2e7e83a06a34c2c478336040"
+    },
+    "_vendor/skills/datasheets/datasheet_types/__init__.py": {
+      "upstream": "skills/datasheets/datasheet_types/__init__.py",
+      "git_blob": "7b5ee8445afbcb2179741701193f495e731e6842"
+    },
+    "_vendor/skills/datasheets/datasheet_types/base_block.py": {
+      "upstream": "skills/datasheets/datasheet_types/base_block.py",
+      "git_blob": "23feba4ec159d8b9c5b677fc50809299ac0a26d1"
+    },
+    "_vendor/skills/datasheets/datasheet_types/cache_reader.py": {
+      "upstream": "skills/datasheets/datasheet_types/cache_reader.py",
+      "git_blob": "9c1476193b1f70b42bf813877ff2c2157905e565"
+    },
+    "_vendor/skills/datasheets/datasheet_types/codec.py": {
+      "upstream": "skills/datasheets/datasheet_types/codec.py",
+      "git_blob": "8aab158088ace6d3caa7f251bb30aae57a675562"
+    },
+    "_vendor/skills/datasheets/datasheet_types/extraction.py": {
+      "upstream": "skills/datasheets/datasheet_types/extraction.py",
+      "git_blob": "4e63bfd4380b75089fc2f31576439edde32b6c4d"
+    },
+    "_vendor/skills/datasheets/datasheet_types/pinout.py": {
+      "upstream": "skills/datasheets/datasheet_types/pinout.py",
+      "git_blob": "3d1c9b55e26868529b7a59582319fb53737e49f4"
+    },
+    "_vendor/skills/datasheets/datasheet_types/regulator.py": {
+      "upstream": "skills/datasheets/datasheet_types/regulator.py",
+      "git_blob": "501c2be0883d86ad3de6f033f6c6214cf0087e52"
+    },
+    "_vendor/skills/datasheets/datasheet_types/spec_value.py": {
+      "upstream": "skills/datasheets/datasheet_types/spec_value.py",
+      "git_blob": "80448bf6290130a896b34be675dec093e485c969"
+    },
+    "_vendor/skills/datasheets/datasheet_types/trust_gating.py": {
+      "upstream": "skills/datasheets/datasheet_types/trust_gating.py",
+      "git_blob": "35169d3bf1685b35f72d3e49a4f9de7536fcf8d4"
+    },
+    "_vendor/skills/datasheets/distributor_core/__init__.py": {
+      "upstream": "skills/datasheets/distributor_core/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "_vendor/skills/datasheets/distributor_core/cli.py": {
+      "upstream": "skills/datasheets/distributor_core/cli.py",
+      "git_blob": "d2d72219b1ff1ed9efe93c5ec999d9eed360f64f"
+    },
+    "_vendor/skills/datasheets/distributor_core/download.py": {
+      "upstream": "skills/datasheets/distributor_core/download.py",
+      "git_blob": "194b897b5d65c70dfc7b5f2406014f5c97dee3b7"
+    },
+    "_vendor/skills/datasheets/distributor_core/inputs.py": {
+      "upstream": "skills/datasheets/distributor_core/inputs.py",
+      "git_blob": "04367e407909dad6f997e9e5397b327a8aee94f4"
+    },
+    "_vendor/skills/datasheets/distributor_core/manifest.py": {
+      "upstream": "skills/datasheets/distributor_core/manifest.py",
+      "git_blob": "036de67d47d5a35bbbb3c1742f0d2f1e13eafa95"
+    },
+    "_vendor/skills/datasheets/distributor_core/sync.py": {
+      "upstream": "skills/datasheets/distributor_core/sync.py",
+      "git_blob": "fb8627e8e91b588ecb3d13dfb7c0e77fec275954"
+    },
+    "_vendor/skills/datasheets/distributor_core/verify.py": {
+      "upstream": "skills/datasheets/distributor_core/verify.py",
+      "git_blob": "157ba3a7cf2893bfcb31cf29c61731c31672549a"
+    },
+    "_vendor/skills/datasheets/scripts/datasheet_extract_cache.py": {
+      "upstream": "skills/datasheets/scripts/datasheet_extract_cache.py",
+      "git_blob": "376c0239613d5c7ccd8a7776a21272a29a6d333f"
+    },
+    "_vendor/skills/kicad/scripts/analysis_cache.py": {
+      "upstream": "skills/kicad/scripts/analysis_cache.py",
+      "git_blob": "1cefcb96a839ed4c144ab1e28cf34b332bd73663"
+    },
+    "_vendor/skills/kicad/scripts/analyze_schematic.py": {
+      "upstream": "skills/kicad/scripts/analyze_schematic.py",
+      "git_blob": "f36874b131a052c4288a4bcd3bf8a09268feb878"
+    },
+    "_vendor/skills/kicad/scripts/analyzer_envelope.py": {
+      "upstream": "skills/kicad/scripts/analyzer_envelope.py",
+      "git_blob": "0f95a97a76c23242b3597ed048accd352039adf2"
+    },
+    "_vendor/skills/kicad/scripts/capability_mode.py": {
+      "upstream": "skills/kicad/scripts/capability_mode.py",
+      "git_blob": "1bac861474795513128af026b5eca92a1cbce042"
+    },
+    "_vendor/skills/kicad/scripts/design_intent.py": {
+      "upstream": "skills/kicad/scripts/design_intent.py",
+      "git_blob": "a74c3e2da2da528f8aed66cdf1ffe0846dcc0da1"
+    },
+    "_vendor/skills/kicad/scripts/detection_schema.py": {
+      "upstream": "skills/kicad/scripts/detection_schema.py",
+      "git_blob": "e20d0a7a3856423b65c2740d1014bf91781c4159"
+    },
+    "_vendor/skills/kicad/scripts/detector_helpers.py": {
+      "upstream": "skills/kicad/scripts/detector_helpers.py",
+      "git_blob": "1422c3429a4f6e121d78792b6f322e92e5c852a9"
+    },
+    "_vendor/skills/kicad/scripts/diff_engine.py": {
+      "upstream": "skills/kicad/scripts/diff_engine.py",
+      "git_blob": "f27160b39574cc0dfbdd042ec47c4e25e7cc1829"
+    },
+    "_vendor/skills/kicad/scripts/domain_detectors.py": {
+      "upstream": "skills/kicad/scripts/domain_detectors.py",
+      "git_blob": "9fe04c76ff71a672fec52c6b5be0c0a63d767a34"
+    },
+    "_vendor/skills/kicad/scripts/envelopes/__init__.py": {
+      "upstream": "skills/kicad/scripts/envelopes/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "_vendor/skills/kicad/scripts/envelopes/schematic.py": {
+      "upstream": "skills/kicad/scripts/envelopes/schematic.py",
+      "git_blob": "90b135eb52524ff6a8847de8a5ac8fdb0522b546"
+    },
+    "_vendor/skills/kicad/scripts/finding_schema.py": {
+      "upstream": "skills/kicad/scripts/finding_schema.py",
+      "git_blob": "89d8d4cd752478ec7c18e798489a404d7ed41f0d"
+    },
+    "_vendor/skills/kicad/scripts/inputs_builder.py": {
+      "upstream": "skills/kicad/scripts/inputs_builder.py",
+      "git_blob": "9a0ed841daab3a90c0415dd5a4c3b927fab88cf9"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/__init__.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/classify.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/classify.py",
+      "git_blob": "eae83bddd9b432d69823722105955bd8ab863528"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/cli.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/cli.py",
+      "git_blob": "c60e563a85b2693336917c82a996102d6f6dfe90"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/coords.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/coords.py",
+      "git_blob": "2b099fd1ef80bcaaf4a9ec13a95a238815abc4ce"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/diagnostics.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/diagnostics.py",
+      "git_blob": "b0d7f6bd7b4479d7ca3628a2dfa0808443dc0fb3"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/executables.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/executables.py",
+      "git_blob": "342d296c600f17682df468248981469459f4f6d9"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/fields.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/fields.py",
+      "git_blob": "3f7c400c4ff130a20538654c222afd8163ec6c48"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/fileio.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/fileio.py",
+      "git_blob": "f44180bd389651e9245989596a7d22a30187a646"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/instances.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/instances.py",
+      "git_blob": "8d14b2be0a5b929757bc2ae484c628c709054567"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/model.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/model.py",
+      "git_blob": "0297dd82ee7a306a1d8646a89fe8a23249ac2b50"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/netnames.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/netnames.py",
+      "git_blob": "9ae7ac0e37a3e8dba11b38dcb6c106d81ca18e40"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/netquery.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/netquery.py",
+      "git_blob": "5bd8c97a126d1352eeef23ca6f821d502f588ae9"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/parts.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/parts.py",
+      "git_blob": "b2d076a221b745f2d21b217d47b6da979561af99"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/passives.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/passives.py",
+      "git_blob": "6ec1c41b2815c5c5e111d25cc2dc76bf02c31a0a"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/pdn.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/pdn.py",
+      "git_blob": "4c4c44e979c8013d421cf90bfbdd5d636de9b999"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/project.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/project.py",
+      "git_blob": "3a678c4d10c78bdaf7fa1e6b0af3df49abc76cbf"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/render.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/render.py",
+      "git_blob": "64ddd2a492221a81b65a9867d00d9d29cbd616e0"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/sexp.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/sexp.py",
+      "git_blob": "2cce42d2f40f132c5be06e96ed53e93510fa1f40"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/textvars.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/textvars.py",
+      "git_blob": "8b65cdf7e77f0e255e053cc34d6a33b7216c7c73"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/token_cache.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/token_cache.py",
+      "git_blob": "5cd84d2b82c67457ebcb647d76fc50c4a58aa2a7"
+    },
+    "_vendor/skills/kicad/scripts/kicad_core/values.py": {
+      "upstream": "skills/kicad/scripts/kicad_core/values.py",
+      "git_blob": "8135d68bda97c8f15f9f44946a35000ae202cca4"
+    },
+    "_vendor/skills/kicad/scripts/kicad_types.py": {
+      "upstream": "skills/kicad/scripts/kicad_types.py",
+      "git_blob": "4f7ad27e35b402b435970c669f31a8ff60310f96"
+    },
+    "_vendor/skills/kicad/scripts/lifecycle_engine.py": {
+      "upstream": "skills/kicad/scripts/lifecycle_engine.py",
+      "git_blob": "0519b58f8eb1e12519d7a5f396d1681eb089b7e2"
+    },
+    "_vendor/skills/kicad/scripts/lookup_detectors.py": {
+      "upstream": "skills/kicad/scripts/lookup_detectors.py",
+      "git_blob": "97a1d724b0a24e88a05f1609f6820eae85dad2fc"
+    },
+    "_vendor/skills/kicad/scripts/lookup_helpers.py": {
+      "upstream": "skills/kicad/scripts/lookup_helpers.py",
+      "git_blob": "950c09e4b25b8925df13aa93c93d2027a5f3aee2"
+    },
+    "_vendor/skills/kicad/scripts/netlist_queries.py": {
+      "upstream": "skills/kicad/scripts/netlist_queries.py",
+      "git_blob": "47b09920d1ec786a151a779bc7f09f4c18702b3c"
+    },
+    "_vendor/skills/kicad/scripts/output_filters.py": {
+      "upstream": "skills/kicad/scripts/output_filters.py",
+      "git_blob": "9dc1b3363e38eba5516df3ab1f3f2cb4746da30f"
+    },
+    "_vendor/skills/kicad/scripts/output_io.py": {
+      "upstream": "skills/kicad/scripts/output_io.py",
+      "git_blob": "90c381e42decced51292ac97c7a27745631e61e8"
+    },
+    "_vendor/skills/kicad/scripts/project_config.py": {
+      "upstream": "skills/kicad/scripts/project_config.py",
+      "git_blob": "082d4fe23416416e55cb8e00aa3ede8561f3a215"
+    },
+    "_vendor/skills/kicad/scripts/run_id.py": {
+      "upstream": "skills/kicad/scripts/run_id.py",
+      "git_blob": "3212ca2418ba994a1b7828aed055b55791a3e990"
+    },
+    "_vendor/skills/kicad/scripts/schema_codec.py": {
+      "upstream": "skills/kicad/scripts/schema_codec.py",
+      "git_blob": "e974d7ff732d1a473f9f64958ddf1f983e543708"
+    },
+    "_vendor/skills/kicad/scripts/schematic/__init__.py": {
+      "upstream": "skills/kicad/scripts/schematic/__init__.py",
+      "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    "_vendor/skills/kicad/scripts/schematic/audits.py": {
+      "upstream": "skills/kicad/scripts/schematic/audits.py",
+      "git_blob": "bda87b61f1487e7a1345b436df6387291019b681"
+    },
+    "_vendor/skills/kicad/scripts/schematic/bom_stats.py": {
+      "upstream": "skills/kicad/scripts/schematic/bom_stats.py",
+      "git_blob": "529040d43d7e9a048d181938a12e09ab18f72ebb"
+    },
+    "_vendor/skills/kicad/scripts/schematic/connectivity.py": {
+      "upstream": "skills/kicad/scripts/schematic/connectivity.py",
+      "git_blob": "473deb5533da462d30a7ffab3a6e9e08eb8247ec"
+    },
+    "_vendor/skills/kicad/scripts/schematic/erc_pins.py": {
+      "upstream": "skills/kicad/scripts/schematic/erc_pins.py",
+      "git_blob": "94039ec362ddb735a926845c1e65fdcbbd13dc9b"
+    },
+    "_vendor/skills/kicad/scripts/schematic/hierarchy.py": {
+      "upstream": "skills/kicad/scripts/schematic/hierarchy.py",
+      "git_blob": "36d881dd79ef7eee982c0d4200eb0ec768fb47be"
+    },
+    "_vendor/skills/kicad/scripts/schematic/ic_analysis.py": {
+      "upstream": "skills/kicad/scripts/schematic/ic_analysis.py",
+      "git_blob": "df3e8e09a73f52b0e2c53f2e4c0b898a6c652ad8"
+    },
+    "_vendor/skills/kicad/scripts/schematic/legacy_reader.py": {
+      "upstream": "skills/kicad/scripts/schematic/legacy_reader.py",
+      "git_blob": "1cdc4b6c44cd3c984e66db9c3a02aad12610ca00"
+    },
+    "_vendor/skills/kicad/scripts/schematic/net_analysis.py": {
+      "upstream": "skills/kicad/scripts/schematic/net_analysis.py",
+      "git_blob": "a6a05cc656c4390d4d3146ef7187f1dcc1b6eaff"
+    },
+    "_vendor/skills/kicad/scripts/schematic/pipeline.py": {
+      "upstream": "skills/kicad/scripts/schematic/pipeline.py",
+      "git_blob": "77612991f2c840126e920e7d8f46c318821dba1f"
+    },
+    "_vendor/skills/kicad/scripts/schematic/presentation.py": {
+      "upstream": "skills/kicad/scripts/schematic/presentation.py",
+      "git_blob": "77612e82ed9cdb3d58666ded59f59882506618dc"
+    },
+    "_vendor/skills/kicad/scripts/schematic/reader.py": {
+      "upstream": "skills/kicad/scripts/schematic/reader.py",
+      "git_blob": "1ada738c19267d89a6dfd77e132ff4b8889dffc2"
+    },
+    "_vendor/skills/kicad/scripts/schematic/system_analyses.py": {
+      "upstream": "skills/kicad/scripts/schematic/system_analyses.py",
+      "git_blob": "910c625ccaaac023a553163e5d7a9a606e6ba603"
+    },
+    "_vendor/skills/kicad/scripts/signal_detectors.py": {
+      "upstream": "skills/kicad/scripts/signal_detectors.py",
+      "git_blob": "928ca2f7982cc09477ed975dc2e8a27d43952fec"
+    },
+    "_vendor/skills/kicad/scripts/validation_detectors.py": {
+      "upstream": "skills/kicad/scripts/validation_detectors.py",
+      "git_blob": "fb72be2f8b8c1e5f0acbd690a647500e1acfb749"
+    },
+    "scripts/_core_path.py": {
+      "upstream": "skills/lcsc/scripts/_core_path.py",
+      "git_blob": "11d90ae8fec79fe765282dcb7135a88a1ddbb2bc"
+    },
+    "scripts/fetch_datasheet_lcsc.py": {
+      "upstream": "skills/lcsc/scripts/fetch_datasheet_lcsc.py",
+      "git_blob": "847d29b06c12ae996360a48698c1650ad189a197"
+    },
+    "scripts/provider_lcsc.py": {
+      "upstream": "skills/lcsc/scripts/provider_lcsc.py",
+      "git_blob": "4753914f5b90e7d05fe61490b2e5f746c92cd091"
+    },
+    "scripts/search_lcsc.py": {
+      "upstream": "skills/lcsc/scripts/search_lcsc.py",
+      "git_blob": "60da5f9afabdb6da12645660c0d68f17269ab464"
+    },
+    "scripts/sync_datasheets_lcsc.py": {
+      "upstream": "skills/lcsc/scripts/sync_datasheets_lcsc.py",
+      "git_blob": "567ce2c62624f5e280c011fd03612fb7c759cf8c"
+    },
+    "scripts/test_search_lcsc.py": {
+      "upstream": "skills/lcsc/scripts/test_search_lcsc.py",
+      "git_blob": "4a5b60c8bd61ae62b3c014d69ec12d7a19779bf2"
+    },
+    "SKILL.md": {
+      "upstream": "skills/lcsc/SKILL.md",
+      "git_blob": "a0c9c36043caa88b94c7b56acbbedd2e729f858c"
+    }
+  }
+}
